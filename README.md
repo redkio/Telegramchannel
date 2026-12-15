@@ -19,13 +19,14 @@
 | **名字**        | **链接**                                                                  | **功能描述**                           |
 |---------------|------------------------------------------------------------------|--------------------------------------|
 | **神马搜索** | [@smss](https://t.me/smss?start=spread_7190168235)       | 发送中文关键词搜索群组与频道资源        |
-| **海搜**  | [@haisou](https://t.me/haisou?start=a_7190168235)                 | 搜索关键词帮你找到电报群、频道、视频、音乐 |
+| **极速搜**  | [@jsjs](https://t.me/jsjs?start=ref602A1186)                 | 搜索关键词帮你找到电报群、频道、视频、音乐 |
 | **快搜**     | [@kuaisobot](https://t.me/kuai?start=a_3K2LLXB)         | 中文关键词搜索。                           |
 | **Super搜索** | [@Super](https://t.me/Super?start=ref-7190168235)               | 查找群组、频道                        |
 | **电报中文万能搜索群** | [@soucnc](https://t.me/soucnc)                 | 搜索群组查找频道                        |
 | **SOSO搜索群** | [@soso](https://t.me/sosocnc)                   | 群组输入关键词搜索群组、频道              |
 | **快搜中文搜索群**    | [@kusosoc](https://t.me/kusosoc)               | 查找群组、频道，音乐或机器人 |
 | **超级索引**   | [@CJSY](https://t.me/CJSY?start=7190168235) | 查找群组、频道 |
+| **蚂蚁搜索**    | [@antSeeKBot]( https://t.me/antSeekBot?start=ref_NzE5MDE2ODIzNQ)               | 查找群组、频道，音乐或机器人 |
 
 
 ### 🎵 书籍与音乐搜索
