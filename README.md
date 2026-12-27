@@ -28,6 +28,7 @@
 | **快搜中文搜索群**    | [@kusosoc](https://t.me/kusosoc)               | 查找群组、频道，音乐或机器人 |
 | **超级索引**   | [@CJSY](https://t.me/CJSY?start=7190168235) | 查找群组、频道 |
 | **蚂蚁搜索**    | [@antSeeKBot]( https://t.me/antSeekBot?start=ref_NzE5MDE2ODIzNQ)               | 查找群组、频道，音乐或机器人 |
+| **秒搜** | [@miao6bot](https://t.me/miao6bot?start=seo) | 中文搜索机器人，发送关键词搜索公开群组、频道、视频与资源。网页版：[miao6bot.cc](https://miao6bot.cc) |
 
 
 
